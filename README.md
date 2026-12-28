@@ -1,3 +1,5 @@
+[![CI](https://github.com/harshith1432/PG-Smart-Utility-Tracker/actions/workflows/ci.yml/badge.svg)](https://github.com/harshith1432/PG-Smart-Utility-Tracker/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) ![Python](https://img.shields.io/badge/python-3.12-blue.svg)
+
 ﻿# 🏢 PG Smart Utility Tracker
 
 A complete real-time web application designed for PG/hostel members to check and update the status of shared utilities (Washing Machine, Bathroom, Geyser, etc.) in real time.
